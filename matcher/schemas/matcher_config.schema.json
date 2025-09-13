@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MatcherConfig",
+  "type": "object",
+  "properties": {
+    "weights": {
+      "type": "object",
+      "properties": {
+        "gpa": { "type": "number" },
+        "english": { "type": "number" },
+        "budget": { "type": "number" },
+        "field_alignment": { "type": "number" }
+      }
+    },
+    "thresholds": {
+      "type": "object",
+      "properties": {
+        "safe": { "type": "number" },
+        "moderate": { "type": "number" }
+      }
+    }
+  }
+}

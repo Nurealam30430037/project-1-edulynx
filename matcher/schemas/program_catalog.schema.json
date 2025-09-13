@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProgramCatalogRow_Sprint1",
+  "type": "object",
+  "required": ["program_id","title","level","country","tuition_per_year","min_gpa","min_english","field_keywords"],
+  "properties": {
+    "program_id": { "type": "string" },
+    "title": { "type": "string" },
+    "institution": { "type": "string" },
+    "level": { "type": "string", "enum": ["bachelor", "master", "phd"] },
+    "country": { "type": "string" },
+    "tuition_per_year": { "type": "integer", "minimum": 0 },
+    "min_gpa": { "type": "number", "minimum": 0, "maximum": 4 },
+    "min_english": { "type": "number", "minimum": 0, "maximum": 9 },
+    "field_keywords": { "type": "array", "items": { "type": "string" } },
+    "requires_experience": { "type": "boolean", "default": false }
+  }
+}

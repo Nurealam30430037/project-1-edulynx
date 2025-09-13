@@ -1,0 +1,9 @@
+{
+  "name": "Sample Student",
+  "level": "master",
+  "gpa": 3.0,
+  "english": { "type": "IELTS", "overall": 6.5 },
+  "budget_per_year": 33000,
+  "country_preferences": ["Australia", "Canada"],
+  "background_keywords": ["data", "python", "security"]
+}

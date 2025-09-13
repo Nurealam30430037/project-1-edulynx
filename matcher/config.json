@@ -1,0 +1,12 @@
+{
+  "weights": {
+    "gpa": 0.4,
+    "english": 0.2,
+    "budget": 0.2,
+    "field_alignment": 0.2
+  },
+  "thresholds": {
+    "safe": 75,
+    "moderate": 50
+  }
+}

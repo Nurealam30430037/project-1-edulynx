@@ -1,0 +1,26 @@
+[
+  {
+    "program_id": "P1",
+    "title": "MSc Data Science",
+    "institution": "Example University",
+    "level": "master",
+    "country": "Australia",
+    "tuition_per_year": 38000,
+    "min_gpa": 2.7,
+    "min_english": 6.5,
+    "field_keywords": ["data", "ai", "statistics"],
+    "requires_experience": false
+  },
+  {
+    "program_id": "P2",
+    "title": "MSc Cybersecurity",
+    "institution": "Tech Institute",
+    "level": "master",
+    "country": "Canada",
+    "tuition_per_year": 30000,
+    "min_gpa": 3.0,
+    "min_english": 6.0,
+    "field_keywords": ["security", "networks"],
+    "requires_experience": false
+  }
+]

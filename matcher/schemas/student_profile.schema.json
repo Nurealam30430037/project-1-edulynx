@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudentProfile_Sprint1",
+  "type": "object",
+  "required": ["level", "gpa", "budget_per_year"],
+  "properties": {
+    "name": { "type": "string" },
+    "level": { "type": "string", "enum": ["bachelor", "master", "phd"] },
+    "gpa": { "type": "number", "minimum": 0, "maximum": 4 },
+    "english": {
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["IELTS", "TOEFL", "PTE", "none"] },
+        "overall": { "type": "number", "minimum": 0 }
+      }
+    },
+    "budget_per_year": { "type": "integer", "minimum": 0 },
+    "country_preferences": { "type": "array", "items": { "type": "string" } },
+    "background_keywords": { "type": "array", "items": { "type": "string" } }
+  }
+}
